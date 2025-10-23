@@ -1,0 +1,5 @@
+{
+  "name": "Functional Test Case Generator",
+  "description": "An application that accepts page source HTML, analyzes it with Gemini, and generates a set of functional test cases to help with quality assurance.",
+  "requestFramePermissions": []
+}
